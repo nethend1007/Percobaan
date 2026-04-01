@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Nethend | Material Bangunan Premium</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        :root {
+            --cokelat-brand: #5D4037;
+            --cokelat-light: #8D6E63;
+            --putih-tulang: #FDFCFB;
+        }
+        body { background-color: var(--putih-tulang); font-family: 'Poppins', sans-serif; }
+        .bg-nethend { background-color: var(--cokelat-brand) !important; }
+        .text-nethend { color: var(--cokelat-brand) !important; }
+        
+        /* Navbar Styling */
+        .navbar-brand { letter-spacing: 2px; font-weight: 800; }
+        
+        /* Carousel Styling */
+        .carousel-item { height: 450px; }
+        .carousel-item img { object-fit: cover; height: 100%; filter: brightness(0.6); }
+        
+        /* Product Card Styling */
+        .card-product { 
+            border: none; 
+            border-radius: 15px; 
+            transition: all 0.3s ease;
+            background: #fff;
+        }
+        .card-product:hover { 
+            transform: translateY(-10px); 
+            box-shadow: 0 10px 20px rgba(93, 64, 55, 0.15); 
+        }
+        .img-container { height: 200px; overflow: hidden; border-radius: 15px 15px 0 0; }
+        .btn-buy { 
+            background-color: var(--cokelat-brand); 
+            color: white; 
+            border-radius: 8px;
+            font-weight: 600;
+        }
+        .btn-buy:hover { background-color: var(--cokelat-light); color: white; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-nethend shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="bi bi-house-gear-fill me-2"></i>NETHEND</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Tentang Kami</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-outline-light position-relative" href="#">
+                            <i class="bi bi-cart3"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1350&q=80" class="d-block w-100" alt="Slide 1">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2 class="display-4 fw-bold">Fondasi Kuat, Rumah Hebat</h2>
+                    <p>Diskon hingga 20% untuk semua jenis semen bulan ini.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1350&q=80" class="d-block w-100" alt="Slide 2">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2 class="display-4 fw-bold">Warna Baru Suasana Baru</h2>
+                    <p>Koleksi cat interior terlengkap dengan teknologi anti-noda.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <div class="container py-5">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h3 class="fw-bold text-nethend">Katalog Produk</h3>
+            <div class="dropdown">
+                <button class="btn btn-outline-secondary dropdown-toggle" data-bs-toggle="dropdown">Urutkan</button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Harga Terendah</a></li>
+                    <li><a class="dropdown-item" href="#">Produk Terbaru</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-6 col-md-3">
+                <div class="card h-100 card-product p-2">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?auto=format&fit=crop&w=400&q=60" class="w-100 h-100 object-fit-cover rounded" alt="Semen">
+                    </div>
+                    <div class="card-body px-1">
+                        <span class="badge bg-success mb-2">Stok Tersedia</span>
+                        <h6 class="card-title fw-bold">Semen Gresik 50kg</h6>
+                        <p class="text-nethend fw-bold mb-3">Rp 68.500</p>
+                        <button class="btn btn-buy w-100"><i class="bi bi-plus-lg me-1"></i>Keranjang</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="card h-100 card-product p-2">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1628133144131-0c1ad5521503?auto=format&fit=crop&w=400&q=60" class="w-100 h-100 object-fit-cover rounded" alt="Cat">
+                    </div>
+                    <div class="card-body px-1">
+                        <span class="badge bg-danger mb-2">Promo</span>
+                        <h6 class="card-title fw-bold">Cat Dulux Amber 5L</h6>
+                        <p class="text-nethend fw-bold mb-3">Rp 185.000</p>
+                        <button class="btn btn-buy w-100"><i class="bi bi-plus-lg me-1"></i>Keranjang</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">TOKO NETHEND</h5>
+                    <p class="small text-secondary">Solusi material bangunan terpercaya untuk kebutuhan renovasi dan konstruksi skala besar.</p>
+                </div>
+                <div class="col-md-4 mb-4 text-md-center">
+                    <h5 class="fw-bold mb-3">Tautan Cepat</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-secondary text-decoration-none">Tentang Kami</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">Syarat & Ketentuan</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Kontak</h5>
+                    <p class="small text-secondary"><i class="bi bi-geo-alt me-2"></i>Jl. Material Indah No. 12, Jakarta</p>
+                    <p class="small text-secondary"><i class="bi bi-whatsapp me-2"></i>0812-3456-7890</p>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <p class="text-center small text-secondary">© 2026 Toko Nethend. Built with Bootstrap 5.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
